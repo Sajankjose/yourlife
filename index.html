@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Life in 2051 — Personalised Demographic Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"></div>
+      <div class="brandText">
+        <div class="kicker">Interactive information design</div>
+        <div class="titleRow">
+          <h1 class="h1">Your Life in 2051</h1>
+          <span class="badge" id="rangeBadge">2026 → 2051</span>
+        </div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#cover" class="navlink">Home</a>
+      <a href="#personalisation" class="navlink">Personalise</a>
+      <a href="#story" class="navlink">Story</a>
+      <a href="#explore" class="navlink">Explore</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="cover" aria-label="Cover">
+      <div class="heroInner">
+        <p class="lede">A personalised view of India’s demographic future — based on when and where you live.</p>
+        <p class="muted small">This interactive story uses public population projections. No personal data is stored.</p>
+        <div class="heroActions">
+          <a class="btn" href="#personalisation">Start the story →</a>
+          <span class="hint">Scroll story • clean visuals • public-interest explainer</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="formSection" id="personalisation" aria-label="Personalisation">
+      <div class="formWrap">
+        <div class="progress">Step 1 of 6</div>
+        <div class="card formCard">
+          <h2 class="h2">First, a little about you</h2>
+          <p class="muted">This helps personalise the story. We don’t store your information.</p>
+
+          <form id="userForm" class="formGrid">
+            <label class="field">
+              <span class="fieldLabel">I was born in</span>
+              <input id="birthYear" type="number" inputmode="numeric" min="1900" max="2026" placeholder="Select year" required />
+            </label>
+
+            <label class="field">
+              <span class="fieldLabel">I currently live in</span>
+              <select id="stateSelect" required></select>
+            </label>
+
+            <label class="field">
+              <span class="fieldLabel">You can call me</span>
+              <input id="userName" type="text" placeholder="(Optional)" />
+            </label>
+
+            <label class="field">
+              <span class="fieldLabel">Gender (optional)</span>
+              <select id="genderSelect">
+                <option value="">Prefer not to say</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+
+            <div class="formActions">
+              <button class="btn btnPrimary btnPrimary" id="seeFutureBtn" type="submit">See my future →</button>
+              <div class="muted small" id="formError" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="scrolly" id="story" aria-label="Story">
+      <div class="stickyCard" id="vizCard">
+        <div class="stickyHeader">
+          <div class="stickyLeft">
+            <div class="stickyTitleRow">
+              <div class="stickyTitle" id="stickyTitle">You in 2051</div>
+              <div class="chapterPill" id="chapterPill">Chapter 1 / 6</div>
+            </div>
+            <div class="stickySub" id="stickyMeta">Age: — • Location: —</div>
+          </div>
+          <div class="pill" id="yearPill">2051</div>
+        </div>
+
+        <div class="controlsRow">
+          <label class="controlMini">
+            <span>Place</span>
+            <select id="placeSelect"></select>
+          </label>
+          <label class="controlMini yearMini">
+            <span>Year</span>
+            <div class="yearValue" id="yearValue">2051</div>
+          </label>
+        </div>
+
+        <div class="yearBar">
+          <input id="yearSlider" type="range" min="0" max="2" step="1" value="2" aria-label="Year slider" />
+          <div class="yearTicks" id="yearTicks"></div>
+        </div>
+
+        <div class="kpiGrid" id="kpiGrid"></div>
+
+        <div class="miniPyramid">
+          <div class="miniHead">
+            <div class="miniTitle">Age structure (mini)</div>
+            <div class="miniNote"><span class="chipMini">Children</span><span class="chipMini">Working‑age</span><span class="chipMini">Elderly</span></div>
+          </div>
+          <div class="pyrRow"><div class="pyrLabel">Children</div><div class="pyrBar"><div class="pyrFill" id="pyrChild"></div></div><div class="pyrVal" id="pyrChildVal">—</div></div>
+          <div class="pyrRow"><div class="pyrLabel">Working‑age</div><div class="pyrBar"><div class="pyrFill" id="pyrWork"></div></div><div class="pyrVal" id="pyrWorkVal">—</div></div>
+          <div class="pyrRow"><div class="pyrLabel">Elderly</div><div class="pyrBar"><div class="pyrFill" id="pyrOld"></div></div><div class="pyrVal" id="pyrOldVal">—</div></div>
+        </div>
+
+        <div class="microAnno" id="microAnno"></div>
+
+        <div class="insightBox">
+          <div class="insightTitle">Think with the data</div>
+          <ul class="insightList">
+            <li>If births fall, why can population still rise?</li>
+            <li>Which shifts first—size, or age structure?</li>
+            <li>Which regions need ageing‑ready systems sooner?</li>
+          </ul>
+        </div>
+
+        <div class="sourceRow">
+          <span class="sourceLabel">Source</span>
+          <span class="sourceText" id="sourceText"></span>
+        </div>
+      </div>
+
+      <div class="steps" id="steps">
+        <article class="step" data-scene="hook" data-year="2051">
+          <div class="stepMeta">Scroll story</div>
+          <div class="bigNumber" id="ageNumber">—</div>
+          <div class="bigLabel">years old in 2051</div>
+          <p class="stepLead">This is the India you will live in.</p>
+          <div class="callout">Tip: switch “Place” on the left to compare your state with India.</div>
+        </article>
+
+        <article class="step" data-scene="india2051" data-year="2051">
+          <div class="stepMeta">Scroll story</div>
+          <h2>India in 2051</h2>
+          <p>By the time you are <b><span class="ageInline">—</span></b>, India’s population will be significantly older than it is today. Nearly <b>one in five people</b> will be over the age of 60.</p>
+          <div class="note">Ageing is not just “more elders” — it changes dependency, care, and the structure of economies.</div>
+        </article>
+
+        <article class="step" data-scene="cohort" data-year="2051">
+          <div class="stepMeta">Scroll story</div>
+          <h2>Where you fit in</h2>
+          <p>People around your age will form one of the largest adult cohorts in the country. This shift influences how societies plan for healthcare, work, and everyday life.</p>
+          <div class="note"><b>Population momentum</b>: even when births fall, large age groups continue to shape society for decades.</div>
+        </article>
+
+        <article class="step" data-scene="state" data-year="2051">
+          <div class="stepMeta">Scroll story</div>
+          <h2>Your state in 2051</h2>
+          <p id="stateNarrative">—</p>
+          <div class="note">India’s demographic future is not uniform across regions.</div>
+        </article>
+
+        <article class="step" data-scene="life" data-year="2051">
+          <div class="stepMeta">Scroll story</div>
+          <h2>What everyday life may feel like</h2>
+          <div class="lifeGrid">
+            <div class="lifeCard"><div class="lifeTitle">Healthcare</div><div class="lifeBody">Greater focus on long-term and preventive care.</div></div>
+            <div class="lifeCard"><div class="lifeTitle">Work</div><div class="lifeBody">Longer working lives become more common.</div></div>
+            <div class="lifeCard"><div class="lifeTitle">Families</div><div class="lifeBody">Smaller families and more multi-generation households.</div></div>
+            <div class="lifeCard"><div class="lifeTitle">Cities</div><div class="lifeBody">Public spaces increasingly designed for older adults.</div></div>
+          </div>
+        </article>
+
+        <article class="step" data-scene="zoom" data-year="2031">
+          <div class="stepMeta">Scroll story</div>
+          <h2>Zoom out</h2>
+          <p>Millions of individual lives, like yours, together shape India’s demographic future. Use the year slider to explore the shift from 2026 → 2051.</p>
+          <div class="callout">Try switching the year to 2026 and compare births and age structure.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="explore" id="explore" aria-label="Explore">
+      <div class="exploreHeader">
+        <h2>Explore</h2>
+        <p class="muted">Compare any place across the three available years (2026, 2031, 2051).</p>
+      </div>
+
+      <div class="controls">
+        <label class="control">
+          <span>Metric</span>
+          <select id="metricSelect">
+            <option value="population_million">Population (million)</option>
+            <option value="annual_births_million">Births per year (million)</option>
+            <option value="children_0_14_share_pct">Children share (0–14)</option>
+            <option value="working_age_15_59_share_pct">Working‑age share (15–59)</option>
+            <option value="elderly_60_plus_share_pct">Elderly share (60+)</option>
+            <option value="tfr">Total fertility rate (TFR)</option>
+          </select>
+        </label>
+        <label class="control">
+          <span>Compare</span>
+          <select id="compareSelect">
+            <option value="2026-2051">2026 vs 2051</option>
+            <option value="2031-2051">2031 vs 2051</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="chartCard">
+        <div class="chartHead">
+          <div class="chartTitle" id="chartTitle">Snapshot comparison</div>
+          <div class="chartSub muted" id="chartSub">All places included.</div>
+        </div>
+        <div class="chartBody" id="chartBody"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-label="About">
+      <div class="aboutCard">
+        <h2>About this page</h2>
+        <p class="muted">This personalised MVP uses public population projection summaries for India and available states. It shows only 2026, 2031, and 2051 to keep all comparisons consistent.</p>
+        <p class="muted small">Public information design • No advice • No products</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footInner">
+      <div class="muted small">Source: <span id="footerSource"></span></div>
+      <div class="muted small">•</div>
+      <div class="muted small">Public information design • No advice • No products</div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

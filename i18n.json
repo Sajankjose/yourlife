@@ -1,0 +1,130 @@
+{
+  "en": {
+    "lang_name": "English",
+    "nav": {
+      "story": "Story",
+      "explore": "Explore",
+      "about": "About"
+    },
+    "hero": {
+      "kicker": "Interactive information design",
+      "title": "India’s Demographic Future",
+      "subtitle": "A clean, public explainer of how population, births, and ageing shift from 2021 to 2051.",
+      "cta": "Start",
+      "hint": "Scroll • Tap • Compare"
+    },
+    "chapters": {
+      "c1_title": "The size of India",
+      "c1_body": "Population continues to grow—yet the story changes from rapid growth to structural ageing.",
+      "c2_title": "Births fall quietly",
+      "c2_body": "Even when families have fewer children, total population can keep rising for decades due to momentum.",
+      "c3_title": "A turning point",
+      "c3_body": "The working‑age share peaks around 2031, then slowly declines.",
+      "c4_title": "Ageing becomes visible",
+      "c4_body": "By 2051, about 1 in 5 Indians is elderly (60+). This reshapes healthcare, jobs, and cities.",
+      "c5_title": "States diverge",
+      "c5_body": "Some states remain young; others age early. Compare a few highlight states in this MVP.",
+      "c2_note": "Population momentum: a large base of young adults keeps total population rising even as births fall.",
+      "c3_note": "When the workforce share stops rising, growth depends more on skills, health, and productivity.",
+      "c4_note": "Ageing is not just ‘more elders’ — it changes dependency ratios, care needs, and the design of cities.",
+      "c5_note": "State divergence means one-size-fits-all policies will underperform."
+    },
+    "controls": {
+      "year": "Year",
+      "compare": "Compare",
+      "india": "India",
+      "state": "State",
+      "metric": "Metric"
+    },
+    "metrics": {
+      "population_million": "Population (million)",
+      "annual_births_million": "Births per year (million)",
+      "elderly_60_plus_share_pct": "Elderly share (60+)",
+      "working_age_15_59_share_pct": "Working‑age share (15–59)",
+      "tfr": "Total fertility rate (TFR)"
+    },
+    "insights": {
+      "prompt": "Think with the data",
+      "q1": "If births fall, why does population still rise?",
+      "q2": "Which changes first—size, or age structure?",
+      "q3": "What do states with early ageing need sooner?"
+    },
+    "about": {
+      "title": "About this page",
+      "body": "This is an educational explainer built from headline indicators in the PFI/IIMAD projections report. Expand the dataset (appendix tables) to make this fully state‑wise and year‑wise."
+    },
+    "footer": {
+      "source": "Source",
+      "note": "Public information design • No financial products • No advice"
+    },
+    "glossary": {
+      "tfr": "Total Fertility Rate: average number of children per woman over her lifetime.",
+      "momentum": "Population momentum: population continues to grow after fertility falls because of a young age structure.",
+      "dependency": "Dependency ratio: non-working-age population relative to working-age population."
+    }
+  },
+  "ml": {
+    "lang_name": "മലയാളം",
+    "nav": {
+      "story": "കഥ",
+      "explore": "അന്വേഷിക്കുക",
+      "about": "വിവരം"
+    },
+    "hero": {
+      "kicker": "ഇന്ററാക്ടീവ് ഇൻഫർമേഷൻ ഡിസൈൻ",
+      "title": "ഇന്ത്യയുടെ ജനസംഖ്യ ഭാവി",
+      "subtitle": "2021 മുതൽ 2051 വരെ ജനസംഖ്യ, ജനനങ്ങൾ, പ്രായഘടന എന്നിവ എങ്ങനെ മാറുന്നു എന്നതിനുള്ള ലളിതമായ വിശദീകരണം.",
+      "cta": "ആരംഭിക്കുക",
+      "hint": "സ്ക്രോൾ • ടാപ്പ് • താരതമ്യം"
+    },
+    "chapters": {
+      "c1_title": "ഇന്ത്യയുടെ വലിപ്പം",
+      "c1_body": "ജനസംഖ്യ വളരുന്നു—എന്നാൽ കഥ മാറുന്നു: വേഗത്തിലുള്ള വളർച്ചയിൽ നിന്ന് പ്രായാധിക്യത്തിലേക്ക്.",
+      "c2_title": "ജനനങ്ങൾ നിശ്ശബ്ദമായി കുറയുന്നു",
+      "c2_body": "കുറഞ്ഞ ജനനനിരക്കുണ്ടായാലും ‘മോമെന്റം’ മൂലം ജനസംഖ്യ വർഷങ്ങളോളം ഉയർന്നേക്കാം.",
+      "c3_title": "ഒരു വഴിത്തിരിവ്",
+      "c3_body": "പ്രവർത്തനപ്രായ വിഭാഗത്തിന്റെ വിഹിതം (15–59) ഏകദേശം 2031‑ൽ പരമാവധി എത്തുന്നു, തുടർന്ന് മന്ദഗതിയിൽ കുറയുന്നു.",
+      "c4_title": "പ്രായാധിക്യം തെളിഞ്ഞു കാണാം",
+      "c4_body": "2051‑ൽ ഏകദേശം ഓരോ 5 പേരിൽ ഒരാൾ മുതിർന്നവർ (60+). ഇത് ആരോഗ്യം, തൊഴിൽ, നഗരങ്ങൾ എന്നിവയെ ബാധിക്കും.",
+      "c5_title": "സംസ്ഥാനങ്ങൾ വ്യത്യസ്ത ദിശയിൽ",
+      "c5_body": "ചില സംസ്ഥാനങ്ങൾ യുവത്വം നിലനിർത്തുന്നു; ചിലത് വേഗത്തിൽ പ്രായാധിക്യത്തിലേക്ക്. ഈ MVP‑യിൽ ചില ഉദാഹരണങ്ങൾ മാത്രം.",
+      "c2_note": "ജനസംഖ്യ ‘മോമെന്റം’: ജനനങ്ങൾ കുറയുമ്പോഴും വലിയ യുവജനസംഖ്യ കാരണം മൊത്തം ജനസംഖ്യ കുറേ കാലം ഉയരും.",
+      "c3_note": "പ്രവർത്തനപ്രായ വിഭാഗം ഉയരുന്നത് നിൽക്കുമ്പോൾ വളർച്ച കൂടുതൽ ആശ്രയിക്കുന്നത് കഴിവുകളും ആരോഗ്യമുമാകും.",
+      "c4_note": "പ്രായാധിക്യം ‘കൂടുതൽ മുതിർന്നവർ’ മാത്രം അല്ല — ആശ്രിതത്വം, പരിചരണം, നഗര രൂപകൽപ്പന എല്ലാം മാറ്റും.",
+      "c5_note": "സംസ്ഥാന വ്യത്യാസങ്ങൾ കാരണം ‘ഒറ്റ നയം’ എല്ലായിടത്തും ഒരുപോലെ ഫലപ്രദമാകില്ല."
+    },
+    "controls": {
+      "year": "വർഷം",
+      "compare": "താരതമ്യം",
+      "india": "ഇന്ത്യ",
+      "state": "സംസ്ഥാനം",
+      "metric": "മെട്രിക്"
+    },
+    "metrics": {
+      "population_million": "ജനസംഖ്യ (മില്ല്യൺ)",
+      "annual_births_million": "വർഷത്തിലെ ജനനങ്ങൾ (മില്ല്യൺ)",
+      "elderly_60_plus_share_pct": "മുതിർന്നവർ (60+) വിഹിതം",
+      "working_age_15_59_share_pct": "പ്രവർത്തനപ്രായം (15–59) വിഹിതം",
+      "tfr": "മൊത്തം ജനനനിരക്ക് (TFR)"
+    },
+    "insights": {
+      "prompt": "ഡാറ്റയോടെ ചിന്തിക്കാം",
+      "q1": "ജനനങ്ങൾ കുറയുമ്പോഴും ജനസംഖ്യ എങ്ങനെ ഉയരും?",
+      "q2": "ആദ്യം മാറുന്നത് എന്ത്—വലിപ്പമോ, പ്രായഘടനയോ?",
+      "q3": "വേഗത്തിൽ പ്രായാധിക്യമാകുന്ന സംസ്ഥാനങ്ങൾക്കു നേരത്തെ എന്താണ് വേണ്ടത്?"
+    },
+    "about": {
+      "title": "ഈ പേജിനെ കുറിച്ച്",
+      "body": "PFI/IIMAD പ്രവചന റിപ്പോർട്ടിലെ ഹൈലൈറ്റ് സൂചികകളെ അടിസ്ഥാനമാക്കിയുള്ള വിദ്യാഭ്യാസ വിശദീകരണമാണിത്. അപ്പെൻഡിക്‌സ് പട്ടികകൾ ചേർത്താൽ ഇത് മുഴുവൻ സംസ്ഥാന‑വർഷ ഡാറ്റയാക്കി വിപുലീകരിക്കാം."
+    },
+    "footer": {
+      "source": "സ്രോതസ്",
+      "note": "പൊതു ഇൻഫർമേഷൻ ഡിസൈൻ • ധനകാര്യ ഉൽപ്പന്നങ്ങളില്ല • ഉപദേശം അല്ല"
+    },
+    "glossary": {
+      "tfr": "മൊത്തം ജനനനിരക്ക് (TFR): ഒരു സ്ത്രീയുടെ ജീവിതകാലത്ത് ശരാശരി എത്ര കുട്ടികൾ.",
+      "momentum": "ജനസംഖ്യ മോമെന്റം: യുവജന ഘടന മൂലം ജനനനിരക്ക് കുറഞ്ഞാലും ജനസംഖ്യ കുറേകാലം ഉയരുക.",
+      "dependency": "ആശ്രിതാനുപാതം: പ്രവർത്തനപ്രായം ഒഴികെയുള്ളവരുടെ എണ്ണം പ്രവർത്തനപ്രായത്തോട് താരതമ്യം."
+    }
+  }
+}
